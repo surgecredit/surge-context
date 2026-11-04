@@ -14,6 +14,7 @@ Surge Borrow and Surge Earn are Surge's own apps, built on the same rails. They 
 | [LIQUIDITY-PROVIDERS.md](LIQUIDITY-PROVIDERS.md) | A lender, fund, treasury or allocator supplying USDC | Ways to participate, rate curve and fees, how to calculate trailing APY, exits, how lenders are made whole |
 | [PROTOCOL-RISK-FRAMEWORK.md](PROTOCOL-RISK-FRAMEWORK.md) | A risk analyst, curator or auditor | How a Bitcoin-native DeFi protocol is structured, trust model per component, layered risk assessment, liquidation router, open register |
 | [REGULATION.md](REGULATION.md) | Counsel, compliance, a risk team or a regulator | Entity structure, who controls what on each spend path, compliance posture, the questions we get asked and our answers |
+| [BORROW-SDK-PROTOTYPING.md](BORROW-SDK-PROTOTYPING.md) | An engineer pointing a coding agent at an existing wallet or exchange | Installing the `surge-borrow` skill, the prototype's scope, how it fits a self-custody wallet or a custodial exchange, the engineer–agent contract, what to provide, the first session. Experimental, signet only |
 
 ## Using this repo with an AI model
 
