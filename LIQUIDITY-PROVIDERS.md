@@ -94,7 +94,7 @@ The 60-day figure is lower because the variable market spent stretches at lower 
 
 Do not take our number. Three ways to check it, from most convenient to most trustless.
 
-**A. The dashboard.** [earn.surge.credit](https://earn.surge.credit) shows the 30-day weighted average across all markets on the home page, and rate history per market.
+**A. The dashboard.** [markets.surge.credit](https://markets.surge.credit) shows the 30-day weighted average across all markets on the home page, and rate history per market.
 
 **B. The public indexer.** The dashboard reads from a public API. Each event on a market (deposit, withdraw, borrow, repay) records the supply and borrow rate in force from that moment.
 
@@ -229,7 +229,7 @@ The router is simple today. It will add tracks and adapt to conditions (size, vo
 
 | What | Where |
 |---|---|
-| Positions, markets, loans, auctions, rate history | [earn.surge.credit](https://earn.surge.credit) |
+| Positions, markets, loans, auctions, rate history | [markets.surge.credit](https://markets.surge.credit) |
 | Market parameters and history (API) | `api.lp.surge.dev/api/markets`, `/api/indexed/market-snapshots/{id}` |
 | Signer health | [signer.surge.foundation](https://signer.surge.foundation) |
 | Independent TVL | [DefiLlama](https://defillama.com/protocol/surge-credit) |

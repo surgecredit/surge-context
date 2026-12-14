@@ -235,7 +235,7 @@ In every custodial failure of the last cycle, lender funds froze the day the com
 
 | What | Where |
 |---|---|
-| Vaults, markets, loans, auctions | [earn.surge.credit](https://earn.surge.credit) |
+| Vaults, markets, loans, auctions | [markets.surge.credit](https://markets.surge.credit) |
 | Signer health | [signer.surge.foundation](https://signer.surge.foundation) |
 | Contract addresses | [LIQUIDITY-PROVIDERS.md §9](LIQUIDITY-PROVIDERS.md#9-verify-everything) |
 | Audit reports | [surge.credit/security](https://surge.credit/security) |

@@ -178,7 +178,7 @@ What it still owns: its user relationship, its own onboarding, and whatever obli
 
 | What | Where |
 |---|---|
-| Vaults, markets, loans, auctions | [earn.surge.credit](https://earn.surge.credit) |
+| Vaults, markets, loans, auctions | [markets.surge.credit](https://markets.surge.credit) |
 | Signer health, uptime, heartbeat | [signer.surge.foundation](https://signer.surge.foundation) |
 | Docs, including both SDKs | [docs.surge.credit](https://docs.surge.credit) |
 | Audit reports | [surge.credit/security](https://surge.credit/security) |

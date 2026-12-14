@@ -117,7 +117,7 @@ The skill's rules of work apply in full. These are the points the engineer agree
 | The SDK as published | [npmjs.com/package/@surgecredit/borrow-sdk](https://www.npmjs.com/package/@surgecredit/borrow-sdk) |
 | Signet transactions and vaults | [signet.surge.dev](https://signet.surge.dev) |
 | Base Sepolia transactions | [sepolia.basescan.org](https://sepolia.basescan.org) |
-| Test-network positions (about 20 minutes behind) | [testnet.earn.surge.credit/#/vaults](https://testnet.earn.surge.credit/#/vaults) |
+| Test-network positions (about 20 minutes behind) | [testnet.markets.surge.credit/#/vaults](https://testnet.markets.surge.credit/#/vaults) |
 | Signet coins | [wallet.surge.dev](https://wallet.surge.dev) (SurgeSats) |
 | Documentation | [docs.surge.credit](https://docs.surge.credit) |
 | Contact | [contact@surge.credit](mailto:contact@surge.credit) |

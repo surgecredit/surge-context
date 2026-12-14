@@ -28,7 +28,7 @@ Point your model at the whole repo, or paste the file that matches your role. Ea
 
 ## Live sources
 
-- Protocol dashboard: [earn.surge.credit](https://earn.surge.credit)
+- Protocol dashboard: [markets.surge.credit](https://markets.surge.credit)
 - Signer network health: [signer.surge.foundation](https://signer.surge.foundation)
 - Documentation: [docs.surge.credit](https://docs.surge.credit)
 - Audits: [surge.credit/security](https://surge.credit/security)
